@@ -1,0 +1,13 @@
+[build]
+  # Static site: the HTML pages and images live in the project root.
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+# Keep the function source files from being served as public static files.
+[[redirects]]
+  from = "/netlify/*"
+  to = "/index.html"
+  status = 404
+  force = true
