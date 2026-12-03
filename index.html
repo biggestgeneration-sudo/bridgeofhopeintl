@@ -1,0 +1,1473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Bridge Of Hope International - Building Hope. Changing Lives. A humanitarian organisation committed to empowering vulnerable communities.">
+
+<meta name="theme-color" content="#0B304A">
+
+<title>Bridge Of Hope International | Building Hope. Changing Lives.</title>
+
+<style>
+:root {
+  --navy: #124F78;
+  --deep: #0B304A;
+  --gold: #DDB45F;
+  --ivory: #F8F7F2;
+  --white: #FFFFFF;
+  --coral: #D96C56;
+  --text: #35434D;
+  --muted: #71808A;
+  --shadow: 0 12px 35px rgba(11,48,74,.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: white;
+  line-height: 1.7;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+section {
+  padding: 85px 0;
+}
+
+/* HEADER AND NAVIGATION */
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 15px rgba(0,0,0,.06);
+}
+
+.navbar {
+  min-height: 88px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.brand-name {
+  color: var(--deep);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.brand-name span {
+  display: block;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--deep);
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--coral);
+}
+
+.donate-btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--deep);
+  padding: 12px 22px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.donate-btn:hover {
+  background: var(--coral);
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 29px;
+  color: var(--deep);
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(11,48,74,.96), rgba(18,79,120,.73)),
+    url("images/community-development/community-001.jpg")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 750px;
+  padding: 100px 0;
+}
+
+.eyebrow {
+  color: var(--coral);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 17px;
+}
+
+.hero .eyebrow {
+  color: var(--gold);
+}
+
+.hero h1 {
+  font-size: clamp(40px, 5.5vw, 70px);
+  line-height: 1.12;
+  margin-bottom: 23px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  max-width: 600px;
+  font-size: 17px;
+  color: rgba(255,255,255,.9);
+  margin-bottom: 30px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.btn-primary,
+.btn-outline {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 5px;
+  font-weight: 800;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--deep);
+}
+
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  text-align: center;
+  max-width: 740px;
+  margin: 0 auto 48px;
+}
+
+.section-heading h2 {
+  color: var(--deep);
+  font-size: clamp(28px, 4vw, 41px);
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.about-text h2 {
+  color: var(--deep);
+  font-size: 36px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+/* PROGRAMMES */
+
+.programmes,
+.projects {
+  background: var(--ivory);
+}
+
+.programme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.programme-card {
+  display: block;
+  color: inherit;
+  background: white;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: .3s;
+}
+
+.programme-card:hover {
+  transform: translateY(-6px);
+}
+
+.programme-card:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 4px;
+}
+
+.programme-card img {
+  width: 100%;
+  height: 225px;
+  object-fit: cover;
+}
+
+.programme-content {
+  padding: 25px;
+}
+
+.programme-content h3 {
+  color: var(--deep);
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.programme-content p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* MISSION AND VISION */
+
+.mission {
+  background: var(--deep);
+  color: white;
+}
+
+.mission .section-heading h2 {
+  color: white;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.mission-card {
+  padding: 35px;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 9px;
+  background: rgba(255,255,255,.05);
+}
+
+.mission-card h3 {
+  color: var(--gold);
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.mission-card p {
+  color: rgba(255,255,255,.85);
+}
+
+/* INTERNATIONAL OFFICES */
+
+.office-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.office-card {
+  padding: 35px 25px;
+  text-align: center;
+  border-radius: 9px;
+  background: var(--ivory);
+  border-bottom: 4px solid var(--gold);
+}
+
+.office-card h3 {
+  color: var(--deep);
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.office-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* PROJECT GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  background: white;
+  border-radius: 9px;
+  box-shadow: var(--shadow);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-caption {
+  padding: 17px;
+  color: var(--deep);
+  font-weight: 800;
+}
+
+/* HEALTHCARE GALLERY */
+
+.healthcare-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.healthcare-gallery img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+/* CORE VALUES */
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.value-card {
+  background: var(--ivory);
+  padding: 25px 15px;
+  text-align: center;
+  color: var(--deep);
+  font-weight: 800;
+  border-radius: 8px;
+  border-bottom: 3px solid var(--gold);
+}
+
+/* REGISTRATION */
+
+.registration {
+  background: #FFF8E8;
+  border-left: 5px solid var(--gold);
+  border-radius: 6px;
+  padding: 25px;
+}
+
+.registration h3 {
+  color: var(--deep);
+  margin-bottom: 8px;
+}
+
+/* DONATION */
+
+.donation {
+  background: linear-gradient(120deg, var(--navy), var(--deep));
+  text-align: center;
+  color: white;
+}
+
+.donation h2 {
+  font-size: clamp(28px, 4vw, 41px);
+  margin-bottom: 15px;
+}
+
+.donation p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: rgba(255,255,255,.85);
+}
+
+/* CONTACT */
+
+.contact {
+  background: white;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.contact-card {
+  background: var(--ivory);
+  padding: 35px;
+  border-radius: 9px;
+  border-bottom: 4px solid var(--gold);
+}
+
+.contact-card h3 {
+  color: var(--deep);
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.contact-card p {
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.contact-email {
+  display: inline-block;
+  color: var(--navy);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.contact-email:hover {
+  color: var(--coral);
+}
+
+/* SOCIAL MEDIA */
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 18px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.social-item {
+  background: var(--ivory);
+  min-height: 125px;
+  border-radius: 9px;
+  border-bottom: 3px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--deep);
+  transition: .3s;
+}
+
+.social-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.social-item svg {
+  width: 34px;
+  height: 34px;
+  fill: currentColor;
+}
+
+.social-item span {
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* FOOTER */
+
+footer {
+  background: #071F30;
+  color: white;
+  padding: 60px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 45px;
+  margin-bottom: 40px;
+}
+
+.footer-brand img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  background: white;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+footer h3 {
+  color: var(--gold);
+  margin-bottom: 17px;
+}
+
+footer p,
+footer a {
+  color: rgba(255,255,255,.75);
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a:hover {
+  color: var(--gold);
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.footer-social svg {
+  width: 23px;
+  height: 23px;
+  fill: white;
+}
+
+.copyright {
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: rgba(255,255,255,.55);
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .programme-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .social-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .container {
+    width: 90%;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .navbar {
+    min-height: 75px;
+  }
+
+  .brand img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .brand-name {
+    font-size: 14px;
+  }
+
+  .brand-name span {
+    font-size: 9px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 22px 5%;
+    box-shadow: 0 10px 15px rgba(0,0,0,.08);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: 530px;
+    background-position: center;
+  }
+
+  .hero-content {
+    padding: 75px 0;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero-actions {
+    gap: 12px;
+  }
+
+  .about-grid,
+  .mission-grid,
+  .contact-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-image img {
+    height: 300px;
+  }
+
+  .about-text h2 {
+    font-size: 29px;
+  }
+
+  .programme-grid,
+  .gallery-grid,
+  .office-grid,
+  .healthcare-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .programme-card img,
+  .gallery-item img,
+  .healthcare-gallery img {
+    height: 235px;
+  }
+
+  .mission-card {
+    padding: 25px;
+  }
+
+  .social-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    gap: 35px;
+  }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+  .brand-name {
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="brand">
+      <img src="images/branding/bridge-of-hope-logo.png"
+           alt="Bridge Of Hope International logo">
+
+      <div class="brand-name">
+        BRIDGE OF HOPE
+        <span>INTERNATIONAL</span>
+      </div>
+    </a>
+<a href="donate.html" class="donate-btn"
+   style="margin-left:auto; margin-right:10px; padding:10px 14px; font-size:12px; white-space:nowrap;">
+  Donate Now
+</a>
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#programmes">Our Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#offices">Our Offices</a>
+      <a href="#contact">Contact</a>
+      <a href="#donate" class="donate-btn">Support Our Work</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        Together, We Can Make A Difference
+      </div>
+
+      <h1>
+        Building Hope.<br>
+        <span>Changing Lives.</span>
+      </h1>
+
+      <p>
+        Transforming lives, empowering vulnerable communities
+        and promoting human dignity through compassion,
+        service and sustainable development.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#about" class="btn-primary">
+          Discover Our Mission
+        </a>
+
+        <a href="#programmes" class="btn-outline">
+          Explore Our Work
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT US -->
+
+<section id="about">
+  <div class="container about-grid">
+
+    <div class="about-image">
+      <img src="images/community-development/community-001.jpg"
+           alt="Community development and humanitarian outreach">
+    </div>
+
+    <div class="about-text">
+      <div class="eyebrow">Who We Are</div>
+
+      <h2>A Bridge To Hope, Dignity And Opportunity</h2>
+
+      <p>
+        Bridge Of Hope International is a humanitarian organisation
+        committed to transforming lives and empowering vulnerable
+        communities through compassion, service and sustainable
+        development.
+      </p>
+
+      <p>
+        We recognise the challenges faced by individuals and
+        communities, including poverty, hunger, inadequate healthcare,
+        limited educational opportunities, homelessness and inequality.
+      </p>
+
+      <p>
+        Through community outreach, emergency relief, education,
+        healthcare initiatives, social empowerment and partnerships,
+        we seek to create meaningful and lasting change.
+      </p>
+
+      <a href="#programmes" class="donate-btn">
+        Explore Our Programmes
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROGRAMMES -->
+
+<section class="programmes" id="programmes">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">What We Do</div>
+      <h2>Our Humanitarian Programmes</h2>
+
+      <p>
+        We are committed to addressing human needs and helping
+        communities build a better future.
+      </p>
+    </div>
+
+    <div class="programme-grid">
+
+      <!-- CLICKABLE FOOD ASSISTANCE CARD -->
+      <a href="food-assistance.html"
+         class="programme-card"
+         aria-label="Explore our Food Assistance programme">
+
+        <img src="images/food-assistance/food-001.jpg"
+             alt="Food assistance">
+
+        <div class="programme-content">
+          <h3>Food Assistance</h3>
+          <p>
+            Supporting vulnerable individuals and families
+            facing hunger and food insecurity.
+          </p>
+          <p style="color:var(--navy); font-weight:800; margin-top:12px;">
+            Explore Programme →
+          </p>
+        </div>
+
+      </a>
+
+      <a href="education.html" class="programme-card">
+        <img src="images/education/education-001.jpg"
+             alt="Education support">
+        <div class="programme-content">
+          <h3>Education</h3>
+          <p>
+            Promoting access to learning, educational
+            opportunities and brighter futures.
+          </p>
+        </div>
+      </a>
+
+      <a href="healthcare.html" class="programme-card">
+        <img src="images/healthcare/healthcare-001.jpg"
+             alt="Healthcare support">
+        <div class="programme-content">
+          <h3>Healthcare</h3>
+          <p>
+            Supporting healthcare initiatives and access
+            to essential health services.
+          </p>
+        </div>
+      </a>
+
+      <a href="child-welfare.html" class="programme-card">
+        <img src="images/child-welfare/children-001.jpg"
+             alt="Child welfare">
+        <div class="programme-content">
+          <h3>Child Welfare</h3>
+          <p>
+            Promoting the wellbeing, protection and
+            opportunities of vulnerable children.
+          </p>
+        </div>
+      </a>
+
+      <a href="community-development.html" class="programme-card">
+        <img src="images/community-development/community-001.jpg"
+             alt="Community development">
+        <div class="programme-content">
+          <h3>Community Development</h3>
+          <p>
+            Encouraging stronger, more resilient and
+            empowered communities.
+          </p>
+        </div>
+      </a>
+
+      <a href="emergency-relief.html" class="programme-card">
+        <img src="images/emergency-relief/relief-001.jpg"
+             alt="Emergency humanitarian relief">
+        <div class="programme-content">
+          <h3>Emergency Relief</h3>
+          <p>
+            Supporting people and communities affected
+            by emergencies and humanitarian crises.
+          </p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- MISSION AND VISION -->
+
+<section class="mission">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Our Purpose</div>
+      <h2>Our Mission And Vision</h2>
+    </div>
+
+    <div class="mission-grid">
+
+      <div class="mission-card">
+        <h3>Our Mission</h3>
+
+        <p>
+          To transform lives, empower vulnerable communities
+          and promote human dignity through compassion,
+          service and sustainable development.
+
+          We work to address poverty, hunger, inadequate
+          healthcare, limited educational opportunities,
+          homelessness, inequality and humanitarian emergencies,
+          serving people without discrimination.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <h3>Our Vision</h3>
+
+        <p>
+          A world where every human being has the opportunity
+          to live with dignity, access essential resources,
+          fulfil their potential and enjoy a future filled
+          with hope and opportunity.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- INTERNATIONAL OFFICES -->
+
+<section id="offices">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Our International Presence</div>
+
+      <h2>Connecting Communities Across Borders</h2>
+
+      <p>
+        Our international structure connects our work across
+        Europe, North America and Africa.
+      </p>
+    </div>
+
+    <div class="office-grid">
+
+      <div class="office-card">
+        <h3>Scotland, UK</h3>
+        <p>International Headquarters</p>
+      </div>
+
+      <div class="office-card">
+        <h3>United States</h3>
+        <p>Branch Office</p>
+      </div>
+
+      <div class="office-card">
+        <h3>Nigeria</h3>
+        <p>Africa Branch Office</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS AND PHOTO GALLERY -->
+
+<section class="projects" id="projects">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Our Work In Action</div>
+
+      <h2>Projects And Community Outreach</h2>
+
+      <p>
+        A glimpse into the humanitarian areas and communities
+        at the heart of our work.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img src="images/food-assistance/food-001.jpg"
+             alt="Food assistance">
+        <div class="gallery-caption">Food Assistance</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/education/education-001.jpg"
+             alt="Education">
+        <div class="gallery-caption">Education Support</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/healthcare/healthcare-001.jpg"
+             alt="Healthcare">
+        <div class="gallery-caption">Healthcare Initiatives</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/child-welfare/children-001.jpg"
+             alt="Child welfare">
+        <div class="gallery-caption">Child Welfare</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/community-development/community-001.jpg"
+             alt="Community development">
+        <div class="gallery-caption">Community Development</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/emergency-relief/relief-001.jpg"
+             alt="Emergency relief">
+        <div class="gallery-caption">Emergency Relief</div>
+      </div>
+
+    </div>
+
+    <div class="section-heading" style="margin-top:65px; margin-bottom:25px;">
+      <h2>Healthcare Gallery</h2>
+      <p>
+        Healthcare-related photographs from our selected image collection.
+      </p>
+    </div>
+
+    <div class="healthcare-gallery">
+      <img src="images/healthcare/healthcare-001.jpg"
+           alt="Healthcare photograph one">
+
+      <img src="images/healthcare/healthcare-002.jpg"
+           alt="Healthcare photograph two">
+
+      <img src="images/healthcare/healthcare-003.jpg"
+           alt="Healthcare photograph three">
+    </div>
+
+  </div>
+</section>
+
+<!-- CORE VALUES -->
+
+<section>
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">What Guides Us</div>
+      <h2>Our Core Values</h2>
+      <p>
+        The principles that guide our commitment to humanity.
+      </p>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-card">Compassion</div>
+      <div class="value-card">Integrity</div>
+      <div class="value-card">Human Dignity</div>
+      <div class="value-card">Equality</div>
+      <div class="value-card">Service</div>
+      <div class="value-card">Empowerment</div>
+      <div class="value-card">Unity</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- REGISTRATION INFORMATION -->
+
+<section style="padding-top:0;">
+  <div class="container">
+
+    <div class="registration">
+      <h3>Organisational Registration</h3>
+
+      <p>
+        Bridge Of Hope International has completed the required
+        approval processes for charity registration in Scotland
+        and is awaiting issuance of its official registration
+        certificate.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- DONATION -->
+
+<section class="donation" id="donate">
+  <div class="container">
+
+    <div class="eyebrow">Be Part Of The Difference</div>
+
+    <h2>Together, We Can Build A Better Tomorrow</h2>
+
+    <p>
+      Every act of compassion can help create hope and opportunity.
+      Join us in supporting humanitarian work and stronger communities.
+    </p>
+
+    <a href="donate.html" class="btn-primary">
+  Donate Now
+    </a>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Connect With Us</div>
+
+      <h2>Let's Build Hope Together</h2>
+
+      <p>
+        For partnership enquiries, volunteering opportunities
+        and general information, connect with Bridge Of Hope International.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <h3>Contact Information</h3>
+
+        <p>
+          We welcome enquiries from individuals,
+          organisations, partners and supporters.
+        </p>
+
+        <p><strong>Email Address</strong></p>
+
+        <a class="contact-email"
+           href="mailto:bridgeofhopeintl@outlook.com">
+          bridgeofhopeintl@outlook.com
+        </a>
+      </div>
+
+      <div class="contact-card">
+        <h3>Our International Locations</h3>
+
+        <p><strong>Headquarters:</strong> Scotland, United Kingdom</p>
+
+        <p><strong>Branch Office:</strong> United States of America</p>
+
+        <p><strong>Africa Branch:</strong> Nigeria</p>
+
+        <p>
+          Together, we can make a difference across borders.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+
+<section id="social-media" style="background:var(--ivory);">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Stay Connected</div>
+
+      <h2>Connect With Us</h2>
+
+      <p>
+        Follow our journey as we build hope and change
+        lives across borders.
+      </p>
+    </div>
+
+    <div class="social-grid">
+
+      <!-- FACEBOOK -->
+      <div class="social-item" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" role="img" aria-label="Facebook">
+          <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.2H7.7V13h2.7v8z"/>
+        </svg>
+        <span>Facebook</span>
+      </div>
+
+      <!-- INSTAGRAM -->
+      <div class="social-item" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" role="img" aria-label="Instagram">
+          <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/>
+        </svg>
+        <span>Instagram</span>
+      </div>
+
+      <!-- LINKEDIN -->
+      <div class="social-item" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" role="img" aria-label="LinkedIn">
+          <path d="M5.2 3a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM3.3 9h3.8v12H3.3zm6.1 0H13v1.6h.1A4.1 4.1 0 0 1 16.8 8.7c4 0 4.7 2.6 4.7 6V21h-3.8v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9.4z"/>
+        </svg>
+        <span>LinkedIn</span>
+      </div>
+
+      <!-- YOUTUBE -->
+      <div class="social-item" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" role="img" aria-label="YouTube">
+          <path d="M23 7a3 3 0 0 0-2.1-2.1C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7a31 31 0 0 0-.5 5 31 31 0 0 0 .5 5 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5A3 3 0 0 0 23 17a31 31 0 0 0 .5-5 31 31 0 0 0-.5-5zM10 15.5v-7l6 3.5z"/>
+        </svg>
+        <span>YouTube</span>
+      </div>
+
+      <!-- TIKTOK -->
+      <div class="social-item" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" role="img" aria-label="TikTok">
+          <path d="M19.6 7.1a5.8 5.8 0 0 1-4.1-4.8V2h-3.8v13.5a2.8 2.8 0 1 1-2-2.7V9a6.6 6.6 0 1 0 5.8 6.5V9a9.4 9.4 0 0 0 5.5 1.8V7a5.8 5.8 0 0 1-1.4.1z"/>
+        </svg>
+        <span>TikTok</span>
+      </div>
+
+      <!-- WHATSAPP -->
+      <div class="social-item" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp">
+          <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 3.8 3.4 1.4.6 2 .6 2.7.5.4-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+
+        <img src="images/branding/bridge-of-hope-logo.png"
+             alt="Bridge Of Hope International logo">
+
+        <h3>Bridge Of Hope International</h3>
+
+        <p>Building Hope. Changing Lives.</p>
+
+        <p style="margin-top:12px;">
+          Together, we can make a difference across borders.
+        </p>
+
+        <div class="footer-social">
+
+          <a href="#social-media" aria-label="Our social media">
+            <svg viewBox="0 0 24 24">
+              <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.2H7.7V13h2.7v8z"/>
+            </svg>
+          </a>
+
+          <a href="#social-media" aria-label="Our social media">
+            <svg viewBox="0 0 24 24">
+              <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/>
+            </svg>
+          </a>
+
+          <a href="#social-media" aria-label="Our social media">
+            <svg viewBox="0 0 24 24">
+              <path d="M5.2 3a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM3.3 9h3.8v12H3.3zm6.1 0H13v1.6h.1A4.1 4.1 0 0 1 16.8 8.7c4 0 4.7 2.6 4.7 6V21h-3.8v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9.4z"/>
+            </svg>
+          </a>
+
+          <a href="#social-media" aria-label="Our social media">
+            <svg viewBox="0 0 24 24">
+              <path d="M23 7a3 3 0 0 0-2.1-2.1C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7a31 31 0 0 0-.5 5 31 31 0 0 0 .5 5 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5A3 3 0 0 0 23 17a31 31 0 0 0 .5-5 31 31 0 0 0-.5-5zM10 15.5v-7l6 3.5z"/>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#programmes">Our Programmes</a>
+          <a href="#projects">Projects</a>
+          <a href="#offices">Our Offices</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Contact And Locations</h3>
+
+        <div class="footer-links">
+          <p>Scotland, United Kingdom</p>
+          <p>United States of America</p>
+          <p>Nigeria, Africa</p>
+
+          <a href="mailto:bridgeofhopeintl@outlook.com">
+            bridgeofhopeintl@outlook.com
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Bridge Of Hope International.
+      All Rights Reserved.
+      <br>
+      Building Hope. Changing Lives.
+    </div>
+
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+  navLinks.classList.toggle("active");
+
+  const isOpen = navLinks.classList.contains("active");
+
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+
+  menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+document.querySelectorAll("#navLinks a").forEach(function(link) {
+
+  link.addEventListener("click", function() {
+
+    navLinks.classList.remove("active");
+
+    menuToggle.textContent = "☰";
+
+    menuToggle.setAttribute("aria-expanded", "false");
+
+  });
+
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>

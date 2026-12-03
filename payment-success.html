@@ -1,0 +1,754 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donation Confirmation | Bridge Of Hope International</title>
+
+<style>
+:root {
+  --navy:#124F78;
+  --deep:#0B304A;
+  --gold:#DDB45F;
+  --ivory:#F8F7F2;
+  --white:#FFFFFF;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  font-family:Arial,sans-serif;
+  background:var(--ivory);
+  color:#263746;
+  line-height:1.6;
+}
+
+header {
+  background:white;
+  padding:15px 6%;
+  box-shadow:0 3px 15px rgba(0,0,0,0.07);
+}
+
+.header-inner {
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--deep);
+  text-decoration:none;
+  font-weight:800;
+}
+
+.brand img {
+  width:50px;
+  height:50px;
+  object-fit:contain;
+}
+
+.brand span {
+  font-size:14px;
+  line-height:1.3;
+}
+
+.home-link {
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:700;
+  font-size:14px;
+}
+
+.hero {
+  background:linear-gradient(135deg,var(--deep),var(--navy));
+  color:white;
+  text-align:center;
+  padding:65px 20px;
+}
+
+.hero .eyebrow {
+  color:var(--gold);
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:3px;
+  margin-bottom:12px;
+}
+
+.hero h1 {
+  font-size:clamp(30px,5vw,43px);
+  margin-bottom:12px;
+}
+
+.hero p {
+  max-width:680px;
+  margin:auto;
+  color:#E5EDF2;
+}
+
+.container {
+  width:90%;
+  max-width:850px;
+  margin:50px auto;
+}
+
+.card {
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 5px 25px rgba(0,0,0,0.06);
+  margin-bottom:28px;
+}
+
+.card h2 {
+  color:var(--deep);
+  font-size:23px;
+  margin-bottom:12px;
+}
+
+.card-intro {
+  color:#687985;
+  font-size:14px;
+  margin-bottom:22px;
+}
+
+.summary {
+  background:#F0F5F7;
+  border-left:5px solid var(--gold);
+  padding:20px;
+  border-radius:7px;
+}
+
+.summary p {
+  margin:8px 0;
+  color:#536574;
+}
+
+.summary strong {
+  color:var(--deep);
+}
+
+.field {
+  margin-bottom:20px;
+}
+
+.field label {
+  display:block;
+  color:var(--deep);
+  font-weight:700;
+  margin-bottom:8px;
+}
+
+.field input,
+.field select {
+  width:100%;
+  padding:13px;
+  border:1px solid #CCD7DE;
+  border-radius:7px;
+  font-size:15px;
+  background:white;
+  color:#263746;
+  font-family:Arial,sans-serif;
+}
+
+.field input:focus,
+.field select:focus {
+  outline:2px solid var(--gold);
+  border-color:var(--navy);
+}
+
+.upload-area {
+  border:2px dashed var(--gold);
+  background:#FFFCF5;
+  border-radius:10px;
+  padding:30px 18px;
+  text-align:center;
+}
+
+.upload-area .upload-icon {
+  font-size:38px;
+  margin-bottom:10px;
+}
+
+.upload-area p {
+  color:#687985;
+  font-size:13px;
+  margin-top:8px;
+}
+
+.upload-area input {
+  margin-top:18px;
+  max-width:100%;
+}
+
+.file-name {
+  margin-top:14px;
+  color:var(--navy);
+  font-size:14px;
+  font-weight:700;
+  overflow-wrap:anywhere;
+}
+
+.submit-btn {
+  width:100%;
+  padding:16px;
+  background:var(--gold);
+  color:var(--deep);
+  border:none;
+  border-radius:7px;
+  font-size:16px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.submit-btn:hover {
+  background:#CBA34E;
+}
+
+.submit-btn:disabled {
+  opacity:0.6;
+  cursor:not-allowed;
+}
+
+.notice {
+  background:#FFF5DF;
+  border-left:4px solid var(--gold);
+  border-radius:6px;
+  padding:16px;
+  color:#705522;
+  font-size:13px;
+  margin-top:20px;
+}
+
+#formMessage {
+  margin-top:16px;
+  font-size:14px;
+  font-weight:700;
+  overflow-wrap:anywhere;
+  white-space:pre-wrap;
+}
+
+.contact {
+  text-align:center;
+  padding:15px 10px 35px;
+}
+
+.contact h2 {
+  color:var(--deep);
+  margin-bottom:10px;
+}
+
+footer {
+  background:var(--deep);
+  color:white;
+  text-align:center;
+  padding:28px 15px;
+  font-size:14px;
+}
+
+footer .gold {
+  color:var(--gold);
+  font-weight:800;
+}
+
+footer p {
+  margin:5px 0;
+}
+
+@media(max-width:600px) {
+  .card {
+    padding:22px 17px;
+  }
+
+  .brand img {
+    width:42px;
+    height:42px;
+  }
+
+  .brand span {
+    font-size:12px;
+  }
+
+  .home-link {
+    font-size:12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="images/branding/bridge-of-hope-logo.png"
+           alt="Bridge Of Hope International Logo">
+      <span>
+        BRIDGE OF HOPE<br>
+        INTERNATIONAL
+      </span>
+    </a>
+
+    <a href="index.html" class="home-link">Back to Home</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">THANK YOU FOR YOUR GENEROSITY</div>
+  <h1>Donation Confirmation</h1>
+  <p>
+    Thank you for choosing to support Bridge Of Hope International.
+    Your generosity helps us work towards a brighter future
+    for vulnerable communities.
+  </p>
+</section>
+
+<main class="container">
+
+  <section class="card">
+    <h2>Your Donation Details</h2>
+    <p class="card-intro">
+      These are the donation details selected on the previous page.
+    </p>
+
+    <div class="summary">
+      <p><strong>Donation Amount:</strong>
+        <span id="donationAmount">Not available</span>
+      </p>
+
+      <p><strong>Frequency:</strong>
+        <span id="donationFrequency">Not available</span>
+      </p>
+
+      <p><strong>Programme:</strong>
+        <span id="donationProgramme">Not available</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Submit Your Payment Receipt</h2>
+
+    <p class="card-intro">
+      Regardless of the payment method you use, you may provide
+      your payment receipt or proof of payment using the form below.
+    </p>
+
+    <form id="receiptForm">
+
+      <div class="field">
+        <label for="donorName">Full Name</label>
+        <input type="text" id="donorName"
+               placeholder="Enter your full name"
+               maxlength="150" required>
+      </div>
+
+      <div class="field">
+        <label for="donorEmail">Email Address</label>
+        <input type="email" id="donorEmail"
+               placeholder="Enter your email address"
+               maxlength="254" required>
+      </div>
+
+      <div class="field">
+        <label for="paymentMethod">Payment Method Used</label>
+        <select id="paymentMethod" required>
+          <option value="">Select payment method</option>
+          <option value="Card">Credit or Debit Card</option>
+          <option value="Bank Transfer">Bank Transfer</option>
+          <option value="Mobile Wallet">Mobile Wallet</option>
+          <option value="International Payment">International Payment</option>
+          <option value="Other">Other Payment Method</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="transactionReference">
+          Transaction Reference
+        </label>
+        <input type="text" id="transactionReference"
+               placeholder="Enter your transaction reference"
+               maxlength="200" required>
+      </div>
+
+      <div class="field">
+        <label for="receiptFile">Upload Payment Receipt</label>
+
+        <div class="upload-area">
+          <div class="upload-icon">📄</div>
+          <strong>Choose Your Receipt File</strong>
+
+          <p>
+            Upload a clear image or PDF of your payment receipt.
+          </p>
+
+          <input type="file" id="receiptFile"
+                 accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf"
+                 required>
+
+          <div class="file-name" id="fileName">
+            No file selected
+          </div>
+
+          <p>Accepted formats: JPG, PNG and PDF. Maximum size: 5MB.</p>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitButton">
+        Submit Payment Receipt
+      </button>
+
+      <div id="formMessage" aria-live="polite"></div>
+
+      <div class="notice">
+        <strong>Important:</strong>
+        Your receipt will be stored securely and marked pending review.
+        Uploading a receipt does not automatically confirm that payment
+        has been received. Our team must review and verify the payment.
+      </div>
+
+    </form>
+  </section>
+
+  <section class="contact">
+    <h2>Need Assistance?</h2>
+    <p>
+      Please use the donation receipt form above to submit your
+      payment proof for review.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p class="gold">BRIDGE OF HOPE INTERNATIONAL</p>
+  <p>Building Hope. Changing Lives.</p>
+  <p>© 2026 Bridge Of Hope International. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+// SUPABASE CONNECTION
+
+const SUPABASE_URL =
+  "https://gnvbyuvndzzsbcpxnenh.supabase.co";
+
+// This is the existing public anon key.
+// Never put the service role key in this file.
+
+const SUPABASE_ANON_KEY =
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdudmJ5dXZuZHp6c2JjcHhuZW5oIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxNDQyMDcsImV4cCI6MjExMTcyMDIwN30.66dPaABKPuf9xNgrWGG_Wq4MjwqAFY4jalu77dEukB8";
+
+const FUNCTION_URL =
+  SUPABASE_URL + "/functions/v1/submit-donation-receipt";
+
+let donation = null;
+
+try {
+  donation = JSON.parse(
+    sessionStorage.getItem("bridgeHopeDonation") || "null"
+  );
+} catch (error) {
+  donation = null;
+}
+
+// NORMALISE DONATION FREQUENCY
+
+function normalizeFrequency(value) {
+  const frequency = String(value || "").trim().toLowerCase();
+
+  if (frequency === "monthly") return "Monthly";
+
+  if (
+    frequency === "one-time" ||
+    frequency === "one time" ||
+    frequency === "onetime" ||
+    frequency === "once"
+  ) {
+    return "One-time";
+  }
+
+  return "";
+}
+
+// DISPLAY DONATION INFORMATION
+
+const symbols = {
+  GBP:"£",
+  USD:"$",
+  EUR:"€",
+  NGN:"₦"
+};
+
+if (donation) {
+  const amount = Number(donation.amount);
+  const symbol = symbols[donation.currency] || "";
+
+  document.getElementById("donationAmount").textContent =
+    Number.isFinite(amount)
+      ? symbol + amount.toLocaleString("en-US", {
+          minimumFractionDigits:2,
+          maximumFractionDigits:2
+        })
+      : "Not available";
+
+  document.getElementById("donationFrequency").textContent =
+    normalizeFrequency(donation.frequency) || "Not available";
+
+  document.getElementById("donationProgramme").textContent =
+    donation.programme || "Not available";
+}
+
+const receiptFile = document.getElementById("receiptFile");
+const fileName = document.getElementById("fileName");
+const formMessage = document.getElementById("formMessage");
+const submitButton = document.getElementById("submitButton");
+
+function showMessage(message, color) {
+  formMessage.style.color = color;
+  formMessage.textContent = message;
+}
+
+// FORMAT ERROR DETAILS SAFELY
+
+function getErrorMessage(result, responseText) {
+  if (result && typeof result.error === "string") {
+    return result.error;
+  }
+
+  if (result && result.error && typeof result.error === "object") {
+    return JSON.stringify(result.error);
+  }
+
+  if (result && typeof result.message === "string") {
+    return result.message;
+  }
+
+  return responseText || "The server did not provide an error message.";
+}
+
+// CHECK SELECTED RECEIPT FILE
+
+receiptFile.addEventListener("change", function() {
+  const file = this.files[0];
+
+  showMessage("", "#263746");
+
+  if (!file) {
+    fileName.textContent = "No file selected";
+    return;
+  }
+
+  const allowedTypes = [
+    "image/jpeg",
+    "image/png",
+    "application/pdf"
+  ];
+
+  if (!allowedTypes.includes(file.type)) {
+    this.value = "";
+    fileName.textContent = "Unsupported file type.";
+
+    showMessage(
+      "Please choose a JPG, PNG or PDF file.",
+      "#B42318"
+    );
+    return;
+  }
+
+  if (file.size > 5 * 1024 * 1024) {
+    this.value = "";
+    fileName.textContent = "File is too large.";
+
+    showMessage(
+      "Your receipt must not exceed 5MB.",
+      "#B42318"
+    );
+    return;
+  }
+
+  fileName.textContent = "Selected: " + file.name;
+});
+
+// SUBMIT RECEIPT TO SUPABASE
+
+document.getElementById("receiptForm").addEventListener(
+  "submit",
+  async function(event) {
+
+    event.preventDefault();
+
+    if (!donation) {
+      showMessage(
+        "Donation details could not be found. Please return to the donation page and try again.",
+        "#B42318"
+      );
+      return;
+    }
+
+    if (!SUPABASE_ANON_KEY) {
+      showMessage(
+        "The website connection needs its Supabase public key.",
+        "#B42318"
+      );
+      return;
+    }
+
+    const frequency = normalizeFrequency(donation.frequency);
+    const amount = Number(donation.amount);
+    const currency = String(donation.currency || "").trim();
+    const programme = String(donation.programme || "").trim();
+
+    if (!frequency || !Number.isFinite(amount) || amount <= 0) {
+      showMessage(
+        "The donation details are invalid. Please return to the donation page and try again.",
+        "#B42318"
+      );
+      return;
+    }
+
+    if (!["GBP", "USD", "EUR", "NGN"].includes(currency)) {
+      showMessage(
+        "The selected donation currency is invalid.",
+        "#B42318"
+      );
+      return;
+    }
+
+    if (!programme) {
+      showMessage(
+        "The selected donation programme could not be found.",
+        "#B42318"
+      );
+      return;
+    }
+
+    const file = receiptFile.files[0];
+
+    if (!file) {
+      showMessage("Please select your payment receipt.", "#B42318");
+      return;
+    }
+
+    if (file.size > 5 * 1024 * 1024) {
+      showMessage("Your receipt must not exceed 5MB.", "#B42318");
+      return;
+    }
+
+    const formData = new FormData();
+
+    formData.append(
+      "donor_name",
+      document.getElementById("donorName").value.trim()
+    );
+
+    formData.append(
+      "donor_email",
+      document.getElementById("donorEmail").value.trim()
+    );
+
+    formData.append(
+      "payment_method",
+      document.getElementById("paymentMethod").value
+    );
+
+    formData.append(
+      "transaction_reference",
+      document.getElementById("transactionReference").value.trim()
+    );
+
+    formData.append("donation_amount", String(amount));
+    formData.append("currency", currency);
+    formData.append("donation_frequency", frequency);
+    formData.append("programme", programme);
+    formData.append("receipt", file);
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Submitting Receipt...";
+
+    showMessage(
+      "Please wait while your receipt is securely submitted.",
+      "#805D1C"
+    );
+
+    try {
+      const response = await fetch(FUNCTION_URL, {
+        method: "POST",
+        headers: {
+          "apikey": SUPABASE_ANON_KEY,
+          "Authorization": "Bearer " + SUPABASE_ANON_KEY
+        },
+        body: formData
+      });
+
+      const responseText = await response.text();
+
+      let result = {};
+
+      try {
+        result = responseText ? JSON.parse(responseText) : {};
+      } catch (parseError) {
+        throw new Error(
+          "Server response could not be read. HTTP " +
+          response.status + ". Response: " +
+          responseText.slice(0, 500)
+        );
+      }
+
+      if (!response.ok || !result.success) {
+        const errorText = getErrorMessage(result, responseText);
+        const stage = result.stage
+          ? " | Failure stage: " + result.stage
+          : "";
+
+        throw new Error(
+          errorText + stage + " | HTTP " + response.status
+        );
+      }
+
+      if (result.email_notification === "sent") {
+        showMessage(
+          "Thank you! Your receipt has been securely submitted and saved for review. Our team has also been notified.",
+          "#16723B"
+        );
+      } else {
+        showMessage(
+          "Your receipt has been securely submitted and saved for review. The email notification could not be sent, but your submission is recorded.",
+          "#16723B"
+        );
+      }
+
+      document.getElementById("receiptForm").reset();
+      fileName.textContent = "No file selected";
+      submitButton.textContent = "Receipt Submitted";
+
+      // Keep disabled to prevent accidental duplicate submissions.
+
+    } catch (error) {
+      console.error("Receipt submission error:", error);
+
+      showMessage(
+        error.message || String(error),
+        "#B42318"
+      );
+
+      submitButton.disabled = false;
+      submitButton.textContent = "Submit Payment Receipt";
+    }
+  }
+);
+
+</script>
+
+</body>
+</html>

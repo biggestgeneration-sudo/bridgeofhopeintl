@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Secure Donation Checkout | Bridge Of Hope International</title>
+
+<meta name="description" content="Continue your donation to Bridge Of Hope International.">
+
+<style>
+:root {
+  --navy:#124F78;
+  --deep:#0B304A;
+  --gold:#DDB45F;
+  --ivory:#F8F7F2;
+  --white:#FFFFFF;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  font-family:Arial,sans-serif;
+  background:var(--ivory);
+  color:#263746;
+  line-height:1.6;
+}
+
+header {
+  background:var(--white);
+  padding:15px 6%;
+  box-shadow:0 3px 15px rgba(0,0,0,0.08);
+}
+
+.header-inner {
+  max-width:1150px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--deep);
+  text-decoration:none;
+  font-weight:800;
+}
+
+.brand img {
+  width:55px;
+  height:55px;
+  object-fit:contain;
+}
+
+.brand span {
+  font-size:16px;
+  line-height:1.3;
+}
+
+.back-link {
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:700;
+  font-size:14px;
+}
+
+.hero {
+  background:linear-gradient(135deg,var(--deep),var(--navy));
+  color:white;
+  text-align:center;
+  padding:65px 20px;
+}
+
+.hero .eyebrow {
+  color:var(--gold);
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:3px;
+  margin-bottom:12px;
+}
+
+.hero h1 {
+  font-size:clamp(30px,5vw,45px);
+  margin-bottom:12px;
+}
+
+.hero p {
+  max-width:650px;
+  margin:auto;
+  color:#E5EDF2;
+  font-size:16px;
+}
+
+.container {
+  width:90%;
+  max-width:1050px;
+  margin:55px auto;
+}
+
+.summary {
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 22px rgba(0,0,0,0.06);
+  margin-bottom:35px;
+  border-left:5px solid var(--gold);
+}
+
+.summary h2 {
+  color:var(--deep);
+  font-size:21px;
+  margin-bottom:12px;
+}
+
+.summary p {
+  margin:7px 0;
+  color:#536574;
+}
+
+.payment-heading {
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.payment-heading h2 {
+  color:var(--deep);
+  font-size:27px;
+  margin-bottom:8px;
+}
+
+.payment-heading p {
+  color:#657583;
+}
+
+.payment-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+}
+
+.payment-card {
+  background:white;
+  border-radius:12px;
+  padding:28px;
+  border:1px solid #E5E8EA;
+  box-shadow:0 5px 18px rgba(0,0,0,0.04);
+}
+
+.payment-icon {
+  width:58px;
+  height:58px;
+  border-radius:12px;
+  background:#F1F5F7;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:29px;
+  margin-bottom:17px;
+}
+
+.payment-card h3 {
+  color:var(--deep);
+  font-size:20px;
+  margin-bottom:8px;
+}
+
+.payment-card p {
+  color:#647481;
+  font-size:14px;
+  margin-bottom:18px;
+}
+
+.status {
+  display:inline-block;
+  background:#FFF4DD;
+  color:#805D1C;
+  padding:7px 13px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:800;
+}
+
+.continue-box {
+  margin-top:35px;
+  padding:30px 22px;
+  background:white;
+  border-radius:12px;
+  box-shadow:0 5px 18px rgba(0,0,0,0.05);
+  text-align:center;
+}
+
+.continue-box h3 {
+  color:var(--deep);
+  font-size:23px;
+  margin-bottom:10px;
+}
+
+.continue-box p {
+  color:#647481;
+  font-size:14px;
+  max-width:650px;
+  margin:0 auto 20px;
+}
+
+.continue-btn {
+  display:inline-block;
+  background:var(--gold);
+  color:var(--deep);
+  text-decoration:none;
+  padding:15px 25px;
+  border-radius:7px;
+  font-size:15px;
+  font-weight:800;
+}
+
+.continue-btn:hover {
+  background:#CBA34E;
+}
+
+.security-note {
+  margin-top:35px;
+  padding:25px;
+  background:#EAF1F5;
+  border-radius:10px;
+  text-align:center;
+}
+
+.security-note h3 {
+  color:var(--deep);
+  margin-bottom:8px;
+}
+
+.security-note p {
+  color:#536574;
+  font-size:14px;
+}
+
+.contact-box {
+  text-align:center;
+  margin-top:35px;
+  padding:25px;
+}
+
+.contact-box h3 {
+  color:var(--deep);
+  margin-bottom:8px;
+}
+
+footer {
+  background:var(--deep);
+  color:white;
+  text-align:center;
+  padding:28px 15px;
+  font-size:14px;
+}
+
+footer p {
+  margin:5px 0;
+}
+
+footer .gold {
+  color:var(--gold);
+  font-weight:700;
+}
+
+@media(max-width:650px) {
+  .payment-grid {
+    grid-template-columns:1fr;
+  }
+
+  .hero {
+    padding:50px 18px;
+  }
+
+  .container {
+    margin:35px auto;
+  }
+
+  .brand span {
+    font-size:13px;
+  }
+
+  .brand img {
+    width:45px;
+    height:45px;
+  }
+
+  .continue-btn {
+    display:block;
+    width:100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+
+    <a href="index.html" class="brand">
+      <img src="images/branding/bridge-of-hope-logo.png"
+           alt="Bridge Of Hope International Logo">
+      <span>BRIDGE OF HOPE<br>INTERNATIONAL</span>
+    </a>
+
+    <a href="donate.html" class="back-link">
+      ← Back to Donation
+    </a>
+
+  </div>
+</header>
+
+<section class="hero">
+
+  <div class="eyebrow">YOUR GENEROSITY MAKES A DIFFERENCE</div>
+
+  <h1>Choose Your Payment Method</h1>
+
+  <p>
+    Thank you for supporting Bridge Of Hope International.
+    We are preparing secure payment facilities for supporters
+    around the world.
+  </p>
+
+</section>
+
+<main class="container">
+
+  <section class="summary">
+
+    <h2>Your Donation Summary</h2>
+
+    <p><strong>Donation Amount:</strong>
+      <span id="checkoutAmount">Not yet selected</span>
+    </p>
+
+    <p><strong>Frequency:</strong>
+      <span id="checkoutFrequency">Not yet selected</span>
+    </p>
+
+    <p><strong>Programme:</strong>
+      <span id="checkoutProgramme">Not yet selected</span>
+    </p>
+
+  </section>
+
+  <section class="payment-heading">
+
+    <h2>Available Payment Options</h2>
+
+    <p>
+      These payment facilities are being prepared and are not
+      yet available for live payment processing.
+    </p>
+
+  </section>
+
+  <section class="payment-grid">
+
+    <div class="payment-card">
+      <div class="payment-icon">💳</div>
+      <h3>Credit & Debit Card</h3>
+      <p>
+        Support using eligible Visa, Mastercard and other
+        supported bank cards.
+      </p>
+      <span class="status">Coming Soon</span>
+    </div>
+
+    <div class="payment-card">
+      <div class="payment-icon">🏦</div>
+      <h3>Bank Transfer</h3>
+      <p>
+        Make a contribution through supported bank transfer
+        services and payment instructions.
+      </p>
+      <span class="status">Coming Soon</span>
+    </div>
+
+    <div class="payment-card">
+      <div class="payment-icon">📱</div>
+      <h3>Mobile Wallet</h3>
+      <p>
+        Use supported digital wallets and mobile payment
+        services where available.
+      </p>
+      <span class="status">Coming Soon</span>
+    </div>
+
+    <div class="payment-card">
+      <div class="payment-icon">🌍</div>
+      <h3>International Payments</h3>
+      <p>
+        Convenient international payment options for supporters
+        contributing from different countries.
+      </p>
+      <span class="status">Coming Soon</span>
+    </div>
+
+  </section>
+
+  <section class="continue-box">
+
+    <h3>Already Made a Payment?</h3>
+
+    <p>
+      If you have already completed a payment through an
+      independently arranged method, you can submit your
+      payment receipt for review using the button below.
+      This form does not process payments.
+    </p>
+
+    <a href="payment-success.html" class="continue-btn">
+      Continue to Submit Payment Receipt
+    </a>
+
+  </section>
+
+  <section class="security-note">
+
+    <h3>🔒 Secure Giving Matters</h3>
+
+    <p>
+      We intend to use a secure payment provider to process
+      donations. Payment details will be handled through
+      the provider's checkout system rather than collected
+      directly on this website. Receipt submissions are
+      stored securely and reviewed separately.
+    </p>
+
+  </section>
+
+  <section class="contact-box">
+
+    <h3>Need Help With Your Donation?</h3>
+
+    <p>
+      Please use the donation receipt form above to submit
+      payment proof for review.
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <p class="gold">BRIDGE OF HOPE INTERNATIONAL</p>
+
+  <p>Building Hope. Changing Lives.</p>
+
+  <p>© 2026 Bridge Of Hope International. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+const donation = JSON.parse(
+  sessionStorage.getItem("bridgeHopeDonation") || "null"
+);
+
+if (donation) {
+
+  const symbols = {
+    GBP:"£",
+    USD:"$",
+    EUR:"€",
+    NGN:"₦"
+  };
+
+  const symbol = symbols[donation.currency] || "";
+
+  document.getElementById("checkoutAmount").textContent =
+    symbol + Number(donation.amount).toLocaleString("en-US", {
+      minimumFractionDigits:2,
+      maximumFractionDigits:2
+    });
+
+  document.getElementById("checkoutFrequency").textContent =
+    donation.frequency || "Not selected";
+
+  document.getElementById("checkoutProgramme").textContent =
+    donation.programme || "Not selected";
+
+}
+
+</script>
+
+</body>
+</html>

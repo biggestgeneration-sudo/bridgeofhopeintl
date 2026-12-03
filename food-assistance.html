@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bridge Of Hope International food assistance programme.">
+<title>Food Assistance | Bridge Of Hope International</title>
+
+<style>
+:root {
+  --navy: #124F78;
+  --deep: #0B304A;
+  --gold: #DDB45F;
+  --ivory: #F8F7F2;
+  --white: #FFFFFF;
+  --coral: #D96C56;
+  --text: #354451;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--ivory);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a { text-decoration: none; }
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+header {
+  background: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 12px rgba(0,0,0,.07);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--deep);
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.brand img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: var(--navy);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(11,48,74,.92), rgba(11,48,74,.42)),
+    url("images/food-assistance/food-001.jpg") center/cover no-repeat;
+  color: white;
+  padding: 80px 0;
+}
+
+.hero-content { max-width: 680px; }
+
+.eyebrow {
+  color: var(--gold);
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  line-height: 1.15;
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 620px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--deep);
+  padding: 13px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+.btn:hover { background: white; }
+
+section { padding: 75px 0; }
+
+.section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 40px;
+}
+
+.section-heading h2 {
+  color: var(--deep);
+  font-size: clamp(27px, 4vw, 38px);
+  margin: 10px 0;
+}
+
+.section-heading p { color: #64717c; }
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.intro-grid img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.intro-text h2 {
+  color: var(--deep);
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.intro-text p { margin-bottom: 15px; }
+
+.highlight {
+  background: white;
+  border-left: 5px solid var(--gold);
+  padding: 22px;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+.objectives { background: white; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: var(--ivory);
+  padding: 28px;
+  border-radius: 10px;
+  border-bottom: 4px solid var(--gold);
+}
+
+.number {
+  color: var(--coral);
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.card h3 {
+  color: var(--deep);
+  margin: 10px 0;
+}
+
+.impact {
+  background: var(--deep);
+  color: white;
+  text-align: center;
+}
+
+.impact h2 {
+  color: var(--gold);
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.impact p {
+  max-width: 760px;
+  margin: auto;
+}
+
+/* SIX-PHOTO GALLERY */
+
+.gallery { background: var(--ivory); }
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.photo-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0,0,0,.07);
+  transition: transform .3s ease;
+}
+
+.photo-card:hover {
+  transform: translateY(-5px);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.photo-caption {
+  padding: 16px;
+  color: var(--deep);
+  font-weight: bold;
+  text-align: center;
+}
+
+.cta {
+  text-align: center;
+  background: var(--navy);
+  color: white;
+}
+
+.cta h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.cta p {
+  max-width: 700px;
+  margin: auto;
+}
+
+.cta .btn { background: var(--gold); }
+
+footer {
+  background: var(--deep);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  font-size: 14px;
+}
+
+footer a { color: var(--gold); }
+
+@media (max-width: 800px) {
+  .nav { flex-direction: column; }
+
+  .nav-links {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .intro-grid { grid-template-columns: 1fr; }
+
+  .cards, .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    min-height: 430px;
+    padding: 60px 0;
+  }
+
+  .hero p { font-size: 16px; }
+
+  section { padding: 55px 0; }
+
+  .cards, .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-grid img { height: 270px; }
+
+  .photo-card img { height: 250px; }
+
+  .brand { font-size: 14px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="images/branding/bridge-of-hope-logo.png"
+           alt="Bridge Of Hope International logo">
+      <span>BRIDGE OF HOPE INTERNATIONAL</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About Us</a>
+      <a href="index.html#projects">Our Work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero-content">
+    <div class="eyebrow">Our Humanitarian Programmes</div>
+    <h1>Fighting Hunger. Restoring Hope.</h1>
+    <p>
+      Working towards a world where vulnerable individuals and families
+      can access the food and nourishment they need to live with dignity.
+    </p>
+    <a href="#about-food" class="btn">Discover Our Work</a>
+  </div>
+</section>
+
+<section id="about-food">
+  <div class="container intro-grid">
+    <div>
+      <img src="images/food-assistance/food-001.jpg"
+           alt="Food assistance and humanitarian support">
+    </div>
+
+    <div class="intro-text">
+      <div class="eyebrow">Food Assistance</div>
+      <h2>Because No One Should Go Hungry</h2>
+      <p>
+        Hunger affects families, children and vulnerable individuals
+        in communities across the world. Access to nutritious food is
+        essential for good health, learning and human dignity.
+      </p>
+      <p>
+        Bridge Of Hope International is committed to supporting
+        vulnerable communities through food assistance initiatives,
+        humanitarian outreach and partnerships that help address hunger.
+      </p>
+      <div class="highlight">
+        <strong>Our commitment:</strong>
+        To promote food security, compassion and dignity by supporting
+        people experiencing food insecurity.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="objectives">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Our Priorities</div>
+      <h2>How We Aim to Make a Difference</h2>
+      <p>
+        Our food assistance programme is guided by practical priorities
+        that put people and communities first.
+      </p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="number">01</div>
+        <h3>Supporting Vulnerable Families</h3>
+        <p>Help families facing hardship access essential food supplies and basic necessities.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">02</div>
+        <h3>Helping Children</h3>
+        <p>Promote access to adequate nutrition for children in vulnerable households and communities.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">03</div>
+        <h3>Emergency Food Relief</h3>
+        <p>Support people affected by emergencies, displacement and humanitarian crises.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">04</div>
+        <h3>Community Outreach</h3>
+        <p>Work with communities to identify needs and deliver appropriate humanitarian support.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">05</div>
+        <h3>Partnerships</h3>
+        <p>Encourage collaboration with donors, volunteers and organisations working to reduce hunger.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">06</div>
+        <h3>Long-Term Solutions</h3>
+        <p>Promote sustainable approaches that strengthen food security and community resilience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="impact">
+  <div class="container">
+    <h2>Building Hope Through Compassion</h2>
+    <p>
+      We believe that every person deserves dignity, care and the
+      opportunity to live a healthy life. Together, we can work towards
+      communities where hunger does not stand in the way of hope.
+    </p>
+  </div>
+</section>
+
+<!-- SIX PHOTOGRAPHS -->
+<section class="gallery">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Our Humanitarian Focus</div>
+      <h2>Food Assistance</h2>
+      <p>
+        Every act of compassion can help create a brighter future.
+      </p>
+    </div>
+
+    <div class="photo-grid">
+
+      <div class="photo-card">
+        <img src="images/food-assistance/food-001.jpg"
+             alt="Food assistance photograph one">
+        <div class="photo-caption">Food Support</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/food-assistance/food-002.jpg"
+             alt="Food assistance photograph two">
+        <div class="photo-caption">Helping Families</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/food-assistance/food-003.jpg"
+             alt="Volunteers packing food parcels">
+        <div class="photo-caption">Preparing Food Parcels</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/food-assistance/food-004.jpg"
+             alt="Community food distribution">
+        <div class="photo-caption">Community Distribution</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/food-assistance/food-005.jpg"
+             alt="Food assistance and community outreach">
+        <div class="photo-caption">Serving Communities</div>
+      </div>
+
+      <div class="photo-card">
+        <img src="images/food-assistance/food-006.jpg"
+             alt="Essential food supplies">
+        <div class="photo-caption">Essential Food Supplies</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Be Part of the Change</h2>
+    <p>
+      Your interest, partnership and support can help advance humanitarian
+      efforts to address hunger and strengthen vulnerable communities.
+    </p>
+    <a href="mailto:bridgeofhopeintl@outlook.com" class="btn">
+      Contact Our Team
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>Bridge Of Hope International</strong></p>
+  <p>Building Hope. Changing Lives.</p>
+  <p>Together, we can make a difference across borders.</p>
+  <p>
+    Email:
+    <a href="mailto:bridgeofhopeintl@outlook.com">
+      bridgeofhopeintl@outlook.com
+    </a>
+  </p>
+  <p style="margin-top:15px;">
+    &copy; <span id="year"></span> Bridge Of Hope International.
+    All rights reserved.
+  </p>
+  <p><a href="index.html">Return to Homepage</a></p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
