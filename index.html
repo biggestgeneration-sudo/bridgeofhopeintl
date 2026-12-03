@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -476,6 +475,102 @@ header {
   color: rgba(255,255,255,.85);
 }
 
+/* JOIN OUR COMMUNITY */
+
+.community {
+  background: var(--ivory);
+}
+
+.community-box {
+  max-width: 680px;
+  margin: auto;
+  padding: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--gold);
+}
+
+.community-box h3 {
+  color: var(--deep);
+  font-size: 25px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.community-box > p {
+  color: var(--muted);
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.community-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.community-form input[type="text"],
+.community-form input[type="email"] {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #DCE2E6;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.community-form input:focus {
+  border-color: var(--navy);
+}
+
+.community-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.community-consent input {
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.community-submit {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  background: var(--gold);
+  color: var(--deep);
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.community-submit:hover {
+  background: var(--coral);
+  color: white;
+}
+
+#communityMessage {
+  margin-top: 15px;
+  text-align: center;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .community-box {
+    padding: 25px 20px;
+  }
+}
+
 /* CONTACT */
 
 .contact {
@@ -507,11 +602,15 @@ header {
   margin-bottom: 12px;
 }
 
+/* PRIVATE EMAIL LINK */
+
 .contact-email {
   display: inline-block;
   color: var(--navy);
   font-weight: 800;
+  margin-top: 8px;
   overflow-wrap: anywhere;
+  transition: .3s;
 }
 
 .contact-email:hover {
@@ -801,10 +900,12 @@ footer a {
         <span>INTERNATIONAL</span>
       </div>
     </a>
-<a href="donate.html" class="donate-btn"
-   style="margin-left:auto; margin-right:10px; padding:10px 14px; font-size:12px; white-space:nowrap;">
-  Donate Now
-</a>
+
+    <a href="donate.html" class="donate-btn"
+       style="margin-left:auto; margin-right:10px; padding:10px 14px; font-size:12px; white-space:nowrap;">
+      Donate Now
+    </a>
+
     <button class="menu-toggle" id="menuToggle"
             aria-label="Open navigation menu"
             aria-expanded="false">☰</button>
@@ -815,6 +916,7 @@ footer a {
       <a href="#programmes">Our Work</a>
       <a href="#projects">Projects</a>
       <a href="#offices">Our Offices</a>
+      <a href="#join">Join Us</a>
       <a href="#contact">Contact</a>
       <a href="#donate" class="donate-btn">Support Our Work</a>
     </nav>
@@ -916,7 +1018,6 @@ footer a {
 
     <div class="programme-grid">
 
-      <!-- CLICKABLE FOOD ASSISTANCE CARD -->
       <a href="food-assistance.html"
          class="programme-card"
          aria-label="Explore our Food Assistance programme">
@@ -1217,8 +1318,109 @@ footer a {
     </p>
 
     <a href="donate.html" class="btn-primary">
-  Donate Now
+      Donate Now
     </a>
+
+  </div>
+</section>
+
+<!-- JOIN OUR COMMUNITY -->
+
+<section class="community" id="join">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Stay Informed. Stay Connected.</div>
+
+      <h2>Become Part Of Our Community</h2>
+
+      <p>
+        Join our international community and receive
+        inspiring stories, humanitarian news, programme
+        updates and opportunities to make a difference.
+      </p>
+    </div>
+
+    <div class="community-box">
+
+      <h3>Join Our Mailing Community</h3>
+
+      <p>
+        Subscribe to receive updates from
+        Bridge Of Hope International.
+      </p>
+
+      <form
+  class="community-form"
+  id="communityForm"
+  name="community-signup"
+  method="POST"
+  data-netlify="true"
+  netlify-honeypot="bot-field"
+>
+  <input type="hidden" name="form-name" value="community-signup">
+
+  <p hidden>
+    <label>
+      Leave this field empty:
+      <input name="bot-field">
+    </label>
+  </p>
+
+        <input
+          type="text"
+          name="full_name"
+          placeholder="Your Full Name"
+          autocomplete="name"
+          required
+        >
+
+        <input
+          type="email"
+          name="email"
+          placeholder="Your Email Address"
+          autocomplete="email"
+          required
+        >
+
+        <input
+          type="text"
+          name="country"
+          placeholder="Your Country (Optional)"
+          autocomplete="country-name"
+        >
+
+        <label class="community-consent">
+          <input
+  type="checkbox"
+  name="consent"
+  value="yes"
+  required
+>
+
+          <span>
+            I agree to receive news, announcements and
+            updates from Bridge Of Hope International.
+            I understand that I can unsubscribe at any time.
+          </span>
+        </label>
+
+        <button type="submit" class="community-submit">
+          Join Our Community
+        </button>
+
+      </form>
+
+      <p style="font-size:12px; margin-top:18px;">
+        Your information will be handled in accordance
+        with our privacy policy.
+      </p>
+
+      <div id="communityMessage"
+           role="status"
+           aria-live="polite"></div>
+
+    </div>
 
   </div>
 </section>
@@ -1249,11 +1451,9 @@ footer a {
           organisations, partners and supporters.
         </p>
 
-        <p><strong>Email Address</strong></p>
-
         <a class="contact-email"
            href="mailto:bridgeofhopeintl@outlook.com">
-          bridgeofhopeintl@outlook.com
+          Send Us an Email →
         </a>
       </div>
 
@@ -1293,7 +1493,6 @@ footer a {
 
     <div class="social-grid">
 
-      <!-- FACEBOOK -->
       <div class="social-item" aria-label="Facebook">
         <svg viewBox="0 0 24 24" role="img" aria-label="Facebook">
           <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.2H7.7V13h2.7v8z"/>
@@ -1301,7 +1500,6 @@ footer a {
         <span>Facebook</span>
       </div>
 
-      <!-- INSTAGRAM -->
       <div class="social-item" aria-label="Instagram">
         <svg viewBox="0 0 24 24" role="img" aria-label="Instagram">
           <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/>
@@ -1309,7 +1507,6 @@ footer a {
         <span>Instagram</span>
       </div>
 
-      <!-- LINKEDIN -->
       <div class="social-item" aria-label="LinkedIn">
         <svg viewBox="0 0 24 24" role="img" aria-label="LinkedIn">
           <path d="M5.2 3a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM3.3 9h3.8v12H3.3zm6.1 0H13v1.6h.1A4.1 4.1 0 0 1 16.8 8.7c4 0 4.7 2.6 4.7 6V21h-3.8v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9.4z"/>
@@ -1317,7 +1514,6 @@ footer a {
         <span>LinkedIn</span>
       </div>
 
-      <!-- YOUTUBE -->
       <div class="social-item" aria-label="YouTube">
         <svg viewBox="0 0 24 24" role="img" aria-label="YouTube">
           <path d="M23 7a3 3 0 0 0-2.1-2.1C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7a31 31 0 0 0-.5 5 31 31 0 0 0 .5 5 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5A3 3 0 0 0 23 17a31 31 0 0 0 .5-5 31 31 0 0 0-.5-5zM10 15.5v-7l6 3.5z"/>
@@ -1325,7 +1521,6 @@ footer a {
         <span>YouTube</span>
       </div>
 
-      <!-- TIKTOK -->
       <div class="social-item" aria-label="TikTok">
         <svg viewBox="0 0 24 24" role="img" aria-label="TikTok">
           <path d="M19.6 7.1a5.8 5.8 0 0 1-4.1-4.8V2h-3.8v13.5a2.8 2.8 0 1 1-2-2.7V9a6.6 6.6 0 1 0 5.8 6.5V9a9.4 9.4 0 0 0 5.5 1.8V7a5.8 5.8 0 0 1-1.4.1z"/>
@@ -1333,7 +1528,6 @@ footer a {
         <span>TikTok</span>
       </div>
 
-      <!-- WHATSAPP -->
       <div class="social-item" aria-label="WhatsApp">
         <svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp">
           <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 3.8 3.4 1.4.6 2 .6 2.7.5.4-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/>
@@ -1403,6 +1597,7 @@ footer a {
           <a href="#programmes">Our Programmes</a>
           <a href="#projects">Projects</a>
           <a href="#offices">Our Offices</a>
+          <a href="#join">Join Our Community</a>
           <a href="#contact">Contact Us</a>
         </div>
       </div>
@@ -1416,7 +1611,7 @@ footer a {
           <p>Nigeria, Africa</p>
 
           <a href="mailto:bridgeofhopeintl@outlook.com">
-            bridgeofhopeintl@outlook.com
+            Email Us →
           </a>
         </div>
       </div>
@@ -1467,6 +1662,57 @@ document.querySelectorAll("#navLinks a").forEach(function(link) {
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
+
+
+/* COMMUNITY FORM */
+
+const communityForm = document.getElementById("communityForm");
+const communityMessage = document.getElementById("communityMessage");
+
+communityForm.addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  const submitButton = communityForm.querySelector(".community-submit");
+  const originalButtonText = submitButton.textContent;
+
+  submitButton.disabled = true;
+  submitButton.textContent = "Submitting...";
+  communityMessage.textContent = "";
+
+  try {
+    const formData = new FormData(communityForm);
+    const subscriberData = Object.fromEntries(formData.entries());
+
+    const response = await fetch("/.netlify/functions/subscribe", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(subscriberData)
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      communityMessage.textContent =
+        result.message || "Registration failed. Please try again.";
+      return;
+    }
+
+    communityMessage.textContent =
+      "Thank you for joining our community! Your registration has been received.";
+
+    communityForm.reset();
+
+  } catch (error) {
+    communityMessage.textContent =
+      "Sorry, we couldn't submit your registration. Please try again.";
+
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = originalButtonText;
+  }
+});
 </script>
 
 </body>
